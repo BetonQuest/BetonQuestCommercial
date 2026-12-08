@@ -4,7 +4,7 @@ In this repository, all commercial BetonQuest extensions are managed and the pag
 
 ## Extensions
 
-### [BetonQuestPlus](https://docs.betonquest.com/betonquestplus/)
+### ~~[BetonQuestPlus](https://docs.betonquest.com/betonquestplus/)~~ Archived
 General extension for BetonQuest that adds a lot of new features and improvements.
 
 ---
